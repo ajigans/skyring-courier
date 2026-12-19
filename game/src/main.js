@@ -9,7 +9,7 @@ import { initAudio, engineSound, ringChime, fanfare, thud } from './audio.js';
 const canvas = document.getElementById('game');
 const ctx = canvas.getContext('2d');
 const status = document.getElementById('status');
-const params = new URLSearchParams(window.location.search);
+const params = new URLSearchParams(window.location.search || window.location.hash.slice(1));
 const shot = params.get('shot');
 
 let flight = newFlight();
